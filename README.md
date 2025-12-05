@@ -66,8 +66,8 @@ graph TD
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/yourusername/RAG-Powered-Claims-Query-Assistant.git
-cd RAG-Powered-Claims-Query-Assistant
+git clone https://github.com/prasomjain/claim-query-assistant.git
+cd claim-query-assistant
 ```
 
 ### 2. Backend Setup
@@ -150,7 +150,7 @@ Try asking the chatbot questions like:
 ## 📂 Project Structure
 
 ```
-RAG-Powered-Claims-Query-Assistant/
+claim-query-assistant/
 ├── backend/
 │   ├── app/
 │   │   ├── main.py          # FastAPI entry point
